@@ -1,0 +1,15 @@
+.hero-section {
+    background-image: url('https://images.unsplash.com/photo-1611162616805-494a0a1f2e1a?q=80&w=1974&auto=format&fit=crop');
+    background-size: cover;
+    background-position: center;
+    position: relative;
+}
+
+.hero-overlay {
+    background-color: rgba(0, 0, 0, 0.6);
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+}
